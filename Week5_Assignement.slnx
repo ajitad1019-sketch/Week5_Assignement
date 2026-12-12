@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Question 1 Encapsulation/Question 1 Encapsulation.csproj" />
+  <Project Path="Question 2 Inheritance/Question 2 Inheritance.csproj" />
+  <Project Path="Question 3 Polymorphism/Question 3 Polymorphism.csproj" />
+  <Project Path="Question 4  Interface/Question 4  Interface.csproj" />
+  <Project Path="Question 5 Abstraction/Question 5 Abstraction.csproj" />
+</Solution>
